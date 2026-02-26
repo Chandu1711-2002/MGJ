@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-26T16:10:45 IST" name="Surefire suite" finished-at="2026-02-26T16:10:45 IST" duration-ms="48">
+    <groups>
+    </groups>
+    <test started-at="2026-02-26T16:10:45 IST" name="Surefire test" finished-at="2026-02-26T16:10:45 IST" duration-ms="48">
+      <class name="mavenpractice.MavenPracticeTest">
+        <test-method signature="mpTest()[pri:0, instance:mavenpractice.MavenPracticeTest@27ae2fd0]" started-at="2026-02-26T16:10:45 IST" name="mpTest" finished-at="2026-02-26T16:10:45 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mpTest -->
+      </class> <!-- mavenpractice.MavenPracticeTest -->
+      <class name="Githubpractice.GithubPracticeTest">
+        <test-method signature="gpTest()[pri:0, instance:Githubpractice.GithubPracticeTest@3901d134]" started-at="2026-02-26T16:10:45 IST" name="gpTest" finished-at="2026-02-26T16:10:45 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- gpTest -->
+      </class> <!-- Githubpractice.GithubPracticeTest -->
+      <class name="Jenkinspractice.jenkinsPracticeTest">
+        <test-method signature="jpTest()[pri:0, instance:Jenkinspractice.jenkinsPracticeTest@2928854b]" started-at="2026-02-26T16:10:45 IST" name="jpTest" finished-at="2026-02-26T16:10:45 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- jpTest -->
+      </class> <!-- Jenkinspractice.jenkinsPracticeTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
